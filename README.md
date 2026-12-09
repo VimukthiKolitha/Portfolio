@@ -1,4 +1,4 @@
-# Vimukthi Kolitha — Developer Portfolio
+# Vimukthi Kolitha - Portfolio
 
 A responsive dark-theme developer portfolio built with React, Vite, Tailwind CSS v4, Framer Motion and Lucide icons.
 
@@ -22,7 +22,7 @@ npm run build
 npm run preview
 ```
 
-## Before publishing — personalize the content
+## Before publishing - personalize the content
 
 1. Confirm the technologies in the `skills` array in `src/App.jsx`. Remove anything you cannot confidently use.
 2. Replace the three starter project cards in the `projects` array with accurate project details.
