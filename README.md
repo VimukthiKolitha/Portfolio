@@ -1,3 +1,4 @@
+Live : https://vimukthiportfolio-fvzlbrq61-vkurenus.vercel.app/
 # Vimukthi Kolitha - Portfolio
 
 A responsive dark-theme developer portfolio built with React, Vite, Tailwind CSS v4, Framer Motion and Lucide icons.
