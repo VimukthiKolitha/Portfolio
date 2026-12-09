@@ -166,14 +166,11 @@ main, .site-header, .site-footer { position: relative; z-index: 1; }
 .project-art-3 { background: #b9ecd2; }
 .project-art-top { display: flex; justify-content: space-between; align-items: center; }
 .art-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--amber); border: 2px solid var(--ink); }
-.hopehub-art { align-self: center; display: grid; justify-items: center; font: 700 1.3rem var(--display); color: var(--ink); }
 .hope-mark { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: var(--amber); color: #fff; border: 2px solid var(--ink); box-shadow: var(--shadow-sm); margin-bottom: .5rem; }
-.hopehub-art small { font: 500 .72rem var(--body); color: var(--ink); opacity: .75; }
-.browser-art, .dashboard-art { align-self: center; width: 70%; height: 90px; border: 2px solid var(--ink); border-radius: 10px; background: var(--surface); box-shadow: var(--shadow-sm); padding: 10px; display: grid; gap: 8px; }
-.browser-art { grid-template-columns: 1fr 1fr; }
-.browser-art div { border-radius: 5px; background: rgba(29,27,46,.12); }
-.browser-art div:first-child { grid-column: span 2; background: var(--amber); }
 .dashboard-art { grid-template-columns: 22% 1fr; }
+.project-image { width: 100%; height: 220px; overflow: hidden; border-radius: 12px;}
+.project-image img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+.project-card:hover .project-image img {transform: scale(1.05);}
 .dash-side { border-radius: 5px; background: rgba(29,27,46,.14); }
 .dash-main { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .dash-main i { border-radius: 5px; background: var(--lilac); opacity: .55; }
@@ -182,8 +179,9 @@ main, .site-header, .site-footer { position: relative; z-index: 1; }
 .project-info h3 { font-size: 1.6rem; margin-bottom: .6rem; }
 .project-description { color: var(--muted); font-size: .97rem; margin-bottom: 1.2rem; flex: 1; }
 .project-bottom { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1.4rem; padding-top: 1rem; border-top: 2px dashed rgba(29,27,46,.35); font-size: .82rem; color: var(--muted); }
-.project-placeholder { display: inline-flex; align-items: center; gap: .35rem; }
+.project-placeholder { display: inline-flex; align-items: center; gap: .35rem; cursor: pointer;}
 .project-disclaimer { display: flex; align-items: center; gap: .5rem; }
+.project-links { display: flex; align-items: center; gap: 15px}
 
 /* contact */
 .contact-panel { position: relative; overflow: hidden; padding: clamp(2.5rem, 7vw, 5rem); border-radius: 28px; background: var(--sun); border: 2px solid var(--ink); box-shadow: 10px 10px 0 var(--ink); }
