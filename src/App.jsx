@@ -3,10 +3,12 @@ import { motion } from 'framer-motion'
 import {
   ArrowDownRight, ArrowUpRight, Code2, Github, Linkedin,
   Menu, X, Globe2, Database, Layers3, Smartphone, Wrench, Mail,
-  Terminal, GraduationCap, Languages, MapPin
+  Terminal, GraduationCap, Languages, MapPin,ExternalLink 
 } from 'lucide-react'
 import kolithaImg from './Assets/kolitha.png';
 import hopehub from './Assets/image.png';
+import LocalHelaya from './Assets/localHelaya.png';
+import Suwasetha from './Assets/Suwasetha.png';
 
 const GITHUB = 'https://github.com/VimukthiKolitha'
 const LINKEDIN = 'https://www.linkedin.com/in/vimukthi-kolitha-a53503329/'
@@ -27,20 +29,12 @@ const services = [
 ]
 
 const projects = [
-  {
+{
     number: '01',
-    category: 'ACADEMIC / RESEARCH PROJECT',
-    title: 'HopeHub',
-    description: 'An integrated recovery-support application concept focused on assessment, recovery check-ins and connecting users with support.',
-    tags: ['Mobile', 'Backend integration', 'Research project'],
-    status: 'Academic project',
-    art: hopehub,
-    caption: 'SUPPORT · RECOVERY · CONNECTION',
-  },
-  {
-    number: '02',
+    image : LocalHelaya,
     category: 'FULL-STACK WEB APP',
     title: 'Local Helaya',
+    Live:'https://localfoodmanagementsystemlocalhelaya-lbtzoog2p-vkurenus.vercel.app/',
     description: 'An online food delivery platform where customers browse menus, select items, place orders and pay securely, with their food delivered to their door.',
     tags: ['Node.js', 'Express.js', 'React', 'MongoDB', 'Postman', 'EmailJS'],
     status: '2024',
@@ -48,34 +42,27 @@ const projects = [
     caption: 'FOOD · ORDERS · PAYMENTS',
   },
   {
-    number: '03',
-    category: 'ANDROID APP',
-    title: 'To-Do App',
-    description: 'A productivity app for managing daily tasks: create tasks with a name, date and time, view them in an organized RecyclerView list, and edit or delete as priorities change.',
-    tags: ['Kotlin', 'Android Studio'],
-    status: '2024',
-    art: 'dashboard',
-    caption: 'TASKS · PRODUCTIVITY · MOBILE',
-  },
-  {
-    number: '04',
-    category: 'JAVA APPLICATION',
-    title: 'Student Management',
-    description: 'A system that helps educational institutions manage student information efficiently, simplifying administrative work and centralizing student data.',
-    tags: ['Java', 'Eclipse IDE', 'MySQL'],
-    status: '2024',
-    art: 'dashboard',
-    caption: 'STUDENTS · RECORDS · ADMIN',
-  },
-  {
-    number: '05',
+    number: '02',
+    image : Suwasetha,
     category: 'WEB APPLICATION',
     title: 'Event Management',
+    Live:'https://itpm-project-beta.vercel.app/',
     description: 'A platform that streamlines planning, organization and execution of events, improving coordination for organizers, attendees and stakeholders.',
     tags: ['PHP', 'JavaScript', 'HTML', 'CSS', 'MySQL'],
     status: '2023',
     art: 'browser',
     caption: 'EVENTS · PLANNING · COORDINATION',
+  },
+    {
+    number: '03',
+    image : hopehub,
+    category: 'ACADEMIC / RESEARCH PROJECT',
+    title: 'HopeHub',
+    description: 'An integrated recovery-support application concept focused on assessment, recovery check-ins and connecting users with support.',
+    tags: ['Mobile', 'Backend integration', 'Research project'],
+    status: 'Academic project',
+    art: hopehub,
+    caption: 'SUPPORT · RECOVERY · CONNECTION',
   },
 ]
 
@@ -247,7 +234,9 @@ function App() {
           <div className="project-grid">
             {projects.map((project, index) => (
               <motion.article className="project-card" key={project.number} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.15 }} variants={fadeUp} transition={{ delay: (index % 3) * 0.08 }}>
-                <ProjectArt art={project.art} number={project.number} caption={project.caption} index={index} />
+                <div className="project-image">
+                <img src={project.image} alt={project.title} />
+                </div>
                 <div className="project-info">
                   <p className="eyebrow">{project.category}</p>
                   <h3>{project.title}</h3>
@@ -256,6 +245,7 @@ function App() {
                   <div className="project-bottom">
                     <span>{project.status}</span>
                     <a className="project-placeholder" href={GITHUB} target="_blank" rel="noreferrer"><Github size={14} /> GitHub</a>
+                     <a className="project-placeholder" href={project.Live} target="_blank" rel="noreferrer"><ExternalLink size={14} />Live Website</a>
                   </div>
                 </div>
               </motion.article>
