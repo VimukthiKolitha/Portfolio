@@ -58,7 +58,7 @@ const projects = [
     image : hopehub,
     category: 'ACADEMIC / RESEARCH PROJECT',
     title: 'HopeHub',
-    description: 'An integrated recovery-support application concept focused on assessment, recovery check-ins and connecting users with support.',
+    description: 'An integrated Drug addiction recovery-support application concept focused on assessment, recovery check-ins and connecting users with support.',
     tags: ['Mobile', 'Backend integration', 'Research project'],
     status: 'Academic project',
     art: hopehub,
